@@ -2,8 +2,8 @@ Branch/Lab Name
 <BR>Street Address, Zipcode
 
 <BR># of Machines
-<BR>On-Site Trainer (Yes/No) [Select oee]
-<BR><blockquote>Paid or Volunteer [Select oee]
+<BR>On-Site Trainer (Yes/No) [Select one]
+<BR><blockquote>Paid or Volunteer [Select one]
 <BR>Hours Available
 <BR>Provided by Organization:</blockquote>
 
