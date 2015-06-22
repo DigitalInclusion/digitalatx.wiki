@@ -26,7 +26,7 @@ Programs at the Location (This would be repeated for each program offered at a l
 <BR> Web Development
 <BR> Social Connections
 <BR> Other</blockquote>
-<BR> Program website
+Program website
 <BR> Email contact for this program
 <BR> Program Dates/Hours 
 <BR> Cost (Free / Low cost or sliding scale / Not free) [Select one]
