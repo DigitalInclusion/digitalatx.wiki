@@ -11,8 +11,8 @@ Programs at the Location [This would be repeated for each program offered at a l
 <BR> <blockquote>Program Name
 <BR> Provided by Organization:
 <BR> Program Description
-<BR> <blockquote>Skills Training [Tags]
-<BR> Basic Skills
+<BR> Skills Training [Tags]
+<BR> <blockquote>Basic Skills
 <BR> Microsoft Office
 <BR> Email
 <BR> General Web Searching
