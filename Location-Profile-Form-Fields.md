@@ -1,11 +1,11 @@
 Branch/Lab Name
-Street Address, Zipcode
+<BR>Street Address, Zipcode
 
-# of Machines
-On-Site Trainer (Yes/No)
-Paid or Volunteer 
-Hours Available
-Provided by Organization:
+<BR># of Machines
+<BR><blockquote>On-Site Trainer (Yes/No)
+<BR>Paid or Volunteer 
+<BR>Hours Available
+<BR>Provided by Organization:</blockquote>
 
 Programs at the Location (This would be repeated for each program offered at a location)
 <BR> <blockquote>Program Name
@@ -41,12 +41,12 @@ Programs at the Location (This would be repeated for each program offered at a l
 <BR> Other
 <BR> Status: (Open/Closed) [Select one]</blockquote>
 
-Public Access Status/Restrictions
-Language Capabilities
-Assistive Technology Availability
-Childcare Availability
+<BR>Public Access Status/Restrictions
+<BR>Language Capabilities
+<BR>Assistive Technology Availability
+<BR>Childcare Availability
 
-Free Parking (Yes/No)
-Bus stops (Within 1 block, Within 5 blocks, Not close)
+<BR>Free Parking (Yes/No)
+<BR>Bus stops (Within 1 block, Within 5 blocks, Not close)
 
-Profile Last Updated:
+<BR>Profile Last Updated:
