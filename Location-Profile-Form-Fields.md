@@ -7,7 +7,7 @@ Branch/Lab Name
 <BR>Hours Available
 <BR>Provided by Organization:</blockquote>
 
-Programs at the Location (This would be repeated for each program offered at a location)
+Programs at the Location [This would be repeated for each program offered at a location]
 <BR> <blockquote>Program Name
 <BR> Provided by Organization:
 <BR> Program Description
