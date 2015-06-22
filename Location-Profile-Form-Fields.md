@@ -39,7 +39,7 @@ Program website
 <BR> Homeless 
 <BR> Immigrant 
 <BR> Other</blockquote>
-<BR> Status: (Open/Closed) [Select one]</blockquote>
+Status: (Open/Closed) [Select one]</blockquote>
 
 <BR>Public Access Status/Restrictions
 <BR>Language Capabilities
