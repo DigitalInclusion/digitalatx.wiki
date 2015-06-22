@@ -8,7 +8,7 @@ Hours Available
 Provided by Organization:
 
 Programs at the Location (This would be repeated for each program offered at a location)
-<BR> Program Name
+<BR> <blockquote>Program Name
 <BR> Provided by Organization:
 <BR> Program Description
 <BR> Skills Training [Tags]
@@ -39,7 +39,7 @@ Programs at the Location (This would be repeated for each program offered at a l
 <BR> Homeless 
 <BR> Immigrant 
 <BR> Other
-<BR> Status: (Open/Closed) [Select one]
+<BR> Status: (Open/Closed) [Select one]</blockquote>
 
 Public Access Status/Restrictions
 Language Capabilities
