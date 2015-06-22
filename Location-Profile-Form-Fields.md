@@ -11,7 +11,7 @@ Programs at the Location (This would be repeated for each program offered at a l
 <BR> <blockquote>Program Name
 <BR> Provided by Organization:
 <BR> Program Description
-<BR> Skills Training [Tags]
+<BR> <blockquote>Skills Training [Tags]
 <BR> Basic Skills
 <BR> Microsoft Office
 <BR> Email
@@ -25,20 +25,20 @@ Programs at the Location (This would be repeated for each program offered at a l
 <BR> STEM
 <BR> Web Development
 <BR> Social Connections
-<BR> Other
+<BR> Other</blockquote>
 <BR> Program website
 <BR> Email contact for this program
 <BR> Program Dates/Hours 
 <BR> Cost (Free / Low cost or sliding scale / Not free) [Select one]
 <BR> Clientele Served [Tags]
-<BR> Children 5-12 
+<BR> <blockquote>Children 5-12 
 <BR> Youth 13-18 
 <BR> Adults 
 <BR> Seniors 
 <BR> Disabled 
 <BR> Homeless 
 <BR> Immigrant 
-<BR> Other
+<BR> Other</blockquote>
 <BR> Status: (Open/Closed) [Select one]</blockquote>
 
 <BR>Public Access Status/Restrictions
